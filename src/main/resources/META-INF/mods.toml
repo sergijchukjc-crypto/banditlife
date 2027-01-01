@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="banditlife"
+version="1.0.0"
+displayName="Життя Бандита / Життя Вора"
+description='''
+Рольовий RPG-мод на злодіїв, бандитів, асасинів, пограбування скарбниць королівств, чорний ринок та класову прогресію.
+'''
+
+[[dependencies.banditlife]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.banditlife]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
